@@ -1,0 +1,107 @@
+
+.top-btn{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  text-decoration: none;
+
+}
+        
+a{
+    text-decoration: none;
+    text-decoration: none;
+            color: #958686;
+            transition: all 0.3s ease;
+            position: relative;
+            display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    justify-items: auto;
+}
+p{
+  color: #958686;
+  font-family: 'Times New Roman', Times, serif;
+}
+.email{
+  width: 600px;
+  height: 45px;
+}
+
+td{
+   
+  color: #958686;
+}
+input[type="email"]{
+  width: 340px;
+  height: 30px;
+}
+input[type="text"]{
+  height: 30px;
+}
+input[type="submit"]{
+  width: 340px;
+  background-color: #ff6347; 
+  border-radius: 5%;
+  height: 35px;
+  border: none;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+   color: white;
+  cursor: pointer;
+        
+}
+input[type="password"]{
+  width: 340px;
+  height: 30px;
+   color: #958686;
+}
+h5{
+  color: rgb(244, 70, 7);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+p{
+    
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h3{
+
+  font-size: x-large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+  background-color: rgb(254, 251, 251);
+}
+
+.form{
+  
+  height:30px ;
+  width: 30px;
+}
+ .google-login-btn {
+  background-color: #fff;
+  color: #555;
+ padding: 12px 20px;
+ border: 1px solid #ddd;
+ border-radius: 4px;
+  cursor: pointer;
+ width: 100%;
+ 
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+        }
+        .google-login-btn img {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+        }
+        .footer a {
+            color: #777;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+ .google-login-btn:hover {
+            background-color: #f0f0f0;
+ }

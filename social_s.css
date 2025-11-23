@@ -1,0 +1,110 @@
+ body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+        }
+
+      h5{
+  color: rgb(244, 70, 7);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+        .navbar {
+            background: white;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #ddd;
+        }
+        .nav-left img {
+            height: 40px;
+        }
+        .nav-right a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+        }
+
+    
+        .container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+            padding-bottom: 80px;
+        }
+
+        .login-box {
+            width: 500px;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .login-box h1 {
+            font-size: 42px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .login-box p {
+            font-size: 16px;
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+           color: #958686;
+        }
+        .input-group label {
+            font-size: 14px;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 10px 0 20px;
+            font-size: 14px;
+        }
+        .options a {
+            color: #2d7be5;
+            text-decoration: none;
+        }
+
+        .login-btn {
+            width: 100%;
+            background: #ff671d;
+            color: white;
+            border: none;
+            padding: 14px;
+            font-size: 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            opacity: 0.9;
+        }
+
+        .social {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 15px;
+        }
+        .signup-link a {
+            color: #2d7be5;
+            text-decoration: none;
+        }
